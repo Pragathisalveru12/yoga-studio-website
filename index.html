@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotus Flow Yoga Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#schedule">Classes &amp; Schedule</a>
+            <a href="#enquiry">Enquiry</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Lotus Flow Yoga Studio</h1>
+            <p>Find a little time to stretch, breathe, and unwind.</p>
+            <a href="#schedule">View Schedule</a>
+        </section>
+
+        <section id="schedule">
+            <h2>Classes &amp; Schedule</h2>
+
+            <h3>Beginner Yoga</h3>
+            <p>Learn basic poses and breathing exercises.</p>
+            <p>Monday and Wednesday, 7:00 AM</p>
+
+            <h3>Evening Stretch</h3>
+            <p>Unwind with gentle stretches after a busy day.</p>
+            <p>Tuesday and Thursday, 6:00 PM</p>
+        </section>
+
+        <section id="enquiry">
+            <h2>Enquiry</h2>
+            <p>Use the demo form to ask about a class.</p>
+
+            <form id="enquiry-form">
+                <p>
+                    <label for="full-name">Full name</label>
+                    <input id="full-name" type="text" required>
+                </p>
+
+                <p>
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required>
+                </p>
+
+                <p>
+                    <label for="yoga-class">Preferred class</label>
+                    <select id="yoga-class" required>
+                        <option value="">Choose a class</option>
+                        <option value="beginner">Beginner Yoga</option>
+                        <option value="evening">Evening Stretch</option>
+                    </select>
+                </p>
+
+                <button type="submit" disabled>Check enquiry</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lotus Flow is a fictional studio created for WEB-041.</p>
+    </footer>
+</body>
+</html>

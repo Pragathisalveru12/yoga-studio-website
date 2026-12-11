@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #20352c;
+    background: #f7f5ed;
+}
+
+header,
+footer {
+    padding: 1rem;
+    text-align: center;
+    background: #20352c;
+    color: white;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-underline-offset: 0.25em;
+}
+
+main {
+    width: min(100% - 2rem, 960px);
+    margin: 2rem auto;
+}
+
+section {
+    margin-bottom: 1.5rem;
+    padding: clamp(1rem, 4vw, 3rem);
+    border-radius: 1rem;
+    background: white;
+}
+
+#home {
+    background: #dce9d7;
+}
+
+h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 6vw, 4rem);
+    line-height: 1.1;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+#home a,
+button {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: #285640;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+}
+
+form {
+    max-width: 30rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #68786f;
+    border-radius: 0.4rem;
+    background: white;
+    color: inherit;
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid #b14816;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    background: #606b65;
+}
